@@ -1,0 +1,3 @@
+D:/pdfprint/build/CMakeFiles/pdfparser.dir
+D:/pdfprint/build/CMakeFiles/ALL_BUILD.dir
+D:/pdfprint/build/CMakeFiles/ZERO_CHECK.dir
