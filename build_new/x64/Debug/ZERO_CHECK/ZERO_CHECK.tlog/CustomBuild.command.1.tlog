@@ -1,0 +1,10 @@
+^D:\PDFPRINT\BUILD_NEW\CMAKEFILES\7D3A2DF2D415F7DB291D84F9F9E8B2D7\GENERATE.STAMP.RULE
+setlocal
+D:\CMake\bin\cmake.exe -SD:/pdfprint -BD:/pdfprint/build_new --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/pdfprint/build_new/PDFParser.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

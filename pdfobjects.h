@@ -8,7 +8,7 @@
 #include <memory>
 #include <fstream>
 
-namespace PDFParser {
+namespace PDF {
 
 enum class ObjectType {
     NULL_TYPE,
@@ -156,6 +156,6 @@ struct XRefEntry {
                   isCompressed(false), streamObjectNumber(0), index(0) {}
 };
 
-} // namespace PDFParser
+} // namespace PDF
 
 #endif // PDFOBJECTS_H

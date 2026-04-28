@@ -5,7 +5,7 @@
 #include <stdexcept>
 #include <iomanip>
 
-namespace PDFParser {
+namespace PDF {
 
 PDFParser::PDFParser(const std::string& fname) 
     : filename(fname), majorVersion(0), minorVersion(0), xrefOffset(0) {}
@@ -1109,4 +1109,4 @@ std::string PDFParser::extractTextFromPage(std::shared_ptr<PDFDictionary> page) 
     return result;
 }
 
-} // namespace PDFParser
+} // namespace PDF
