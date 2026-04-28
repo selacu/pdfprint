@@ -2,7 +2,7 @@
 #include <iomanip>
 #include "pdfparser.h"
 
-using namespace PDFParser;
+using namespace PDF;
 
 void printUsage(const char* programName) {
     std::cout << "Usage: " << programName << " <pdf_file>" << std::endl;

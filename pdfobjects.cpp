@@ -1,7 +1,7 @@
 #include "pdfobjects.h"
 #include <sstream>
 
-namespace PDFParser {
+namespace PDF {
 
 void PDFArray::print(std::ostream& os) const {
     os << "[";
@@ -57,4 +57,4 @@ std::string PDFStream::toString() const {
     return oss.str();
 }
 
-} // namespace PDFParser
+} // namespace PDF

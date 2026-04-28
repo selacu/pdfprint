@@ -8,7 +8,7 @@
 #include <vector>
 #include <memory>
 
-namespace PDFParser {
+namespace PDF {
 
 class PDFParser {
 private:
@@ -78,6 +78,6 @@ public:
     std::string extractTextFromPage(std::shared_ptr<PDFDictionary> page);
 };
 
-} // namespace PDFParser
+} // namespace PDF
 
 #endif // PDFPARSER_H
